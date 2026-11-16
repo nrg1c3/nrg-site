@@ -254,7 +254,7 @@ body:has(.mbar) { padding-block-end: var(--mbar-h); }
   .three .num { grid-row: auto; margin-block-end: var(--s-2); }
   .services { grid-template-columns: repeat(2, 1fr); }
   .hdr-wa { display: inline-flex; }
-  .logo { block-size: 2.875rem; }
+  .logo { block-size: 3.25rem; }
   .mbar { display: none; }
   body:has(.mbar) { padding-block-end: 0; }
 }
