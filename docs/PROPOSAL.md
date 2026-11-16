@@ -62,8 +62,9 @@
 
 ### قرار الاستضافة (14 نوفمبر 2026): GitHub Pages
 خطوات النقل لما تكونوا جاهزين:
-1. تفعيل GitHub Pages للريبو `nrg1c3/nrg-site` (Settings → Pages) على الفرع اللي فيه الموقع النهائي.
-2. إضافة ملف `CNAME` فيه `nrg-egypt.com` (بعد موافقة المستخدم بس).
+1. تفعيل GitHub Pages للريبو `nrg1c3/nrg-site`: Settings → Pages → Source = **GitHub Actions**. النشر بيتم أوتوماتيك من الفرع `main` عن طريق `.github/workflows/pages.yml`، وبينشر ملفات الموقع بس (`docs/` و`CLAUDE.md` و`README.md` ما بيتنشروش).
+   - في Settings → General خلي **Default branch = `main`**.
+2. الدومين: Settings → Pages → Custom domain = `nrg-egypt.com` (مع النشر بـ Actions، ملف `CNAME` مش هو اللي بيحدد الدومين — الإعداد ده هو اللي بيحدده).
 3. في DNS عند Namecheap: سجلات A للدومين الرئيسي → `185.199.108.153` و`185.199.109.153` و`185.199.110.153` و`185.199.111.153`، و`www` CNAME → `nrg1c3.github.io`.
 4. **ما يتلمسش:** `api.nrg-egypt.com` و`badalak.nrg-egypt.com` و`wasl.nrg-egypt.com` وسجلات الإيميل (MX/TXT).
 5. بعد ما الدومين يشتغل: تفعيل «Enforce HTTPS» في إعدادات Pages.
