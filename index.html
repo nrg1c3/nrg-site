@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NRG | تطبيقات وأتمتة ومساعدون أذكياء بالعربي</title>
-  <meta name="description" content="NRG شركة تطبيقات وتكنولوجيا وذكاء اصطناعي: تطبيقات للناس مثل بدالك وسايفو، وتطبيقات للشركات، وأتمتة ومساعدون أذكياء.">
-  <meta name="theme-color" content="#0F1F27">
+  <meta name="description" content="NRG شركة تطبيقات وتكنولوجيا وذكاء اصطناعي: تطبيقات للناس مثل بَدَالَك وسايفو، وتطبيقات للشركات، وأتمتة ومساعدون أذكياء.">
+  <meta name="theme-color" content="#0B1B2B">
   <link rel="alternate" hreflang="ar" href="./">
   <link rel="alternate" hreflang="en" href="en/">
   <link rel="alternate" hreflang="x-default" href="./">
@@ -40,9 +40,7 @@
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="NRG — الصفحة الرئيسية">
-      <!-- TODO(content): ملف لوجو NRG الرسمي — المربع ده مؤقت حسب التصميم المعتمد -->
-      <span class="logo" aria-hidden="true">NRG</span>
-      <span>إن آر جي</span>
+      <img class="logo" src="assets/img/brand/nrg-logo-dark.svg" width="430" height="140" alt="NRG — New Rising Generation">
     </a>
     <nav id="nav" class="nav" aria-label="الأقسام">
       <a href="#about">من نحن</a>
@@ -73,7 +71,7 @@
       <h1>نبني <em>تطبيقات وأتمتة ومساعدين أذكياء</em> بالعربي</h1>
       <p class="lead">ماذا نبني؟ ثلاثة أشياء:</p>
       <ol class="three">
-        <li class="reveal"><span class="num">1</span><strong>تطبيقات للناس</strong><span>بدالك للصم وضعاف السمع، وسايفو لأصحاب الـ&nbsp;ADHD</span></li>
+        <li class="reveal"><span class="num">1</span><strong>تطبيقات للناس</strong><span>بَدَالَك للصم وضعاف السمع، وسايفو لأصحاب الـ&nbsp;ADHD</span></li>
         <li class="reveal"><span class="num">2</span><strong>تطبيقات للشركات</strong><span>تطبيق باسم شركتك ولعملائك</span></li>
         <li class="reveal"><span class="num">3</span><strong>أتمتة ومساعدون أذكياء</strong><span>عمل روتيني أقل، ووقت أكثر للمهم</span></li>
       </ol>
@@ -100,8 +98,11 @@
           <li>أتمتة للتقارير والمتابعة اليومية، نستخدمها نحن كل يوم.</li>
         </ul>
         <p class="muted" style="margin-block: var(--s-5) 0">أعمال التشغيل والإدارة لشركاتنا تتولاها C3 في موقع منفصل.
-          <!-- TODO(content): رابط موقع C3 -->
-          <span class="missing">[ناقص: رابط موقع C3]</span></p>
+          <!-- رابط C3 على github.io مؤقتًا — يتغيّر لما C3 ياخد الدومين بتاعه -->
+        </p>
+        <div class="btn-row" style="margin-block-start: var(--s-3)">
+          <a class="btn btn-ghost" href="https://nrg1c3.github.io/c3-site/" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>موقع C3</a>
+        </div>
       </div>
     </div>
   </section>
@@ -114,51 +115,56 @@
 
       <div class="projects">
 
-        <!-- بدالك — المصدر: docs/inputs/wasl/SITE-CARD.md (يكسب عند التعارض) + BRIEF. ممنوع «بيترجم لغة الإشارة». «100 مجرّب» هدف مش عدد مستخدمين. -->
+        <!-- بَدَالَك — المصدر: docs/inputs/wasl/SITE-CARD.md (يكسب عند التعارض) + BRIEF. ممنوع «بيترجم لغة الإشارة». «100 مجرّب» هدف مش عدد مستخدمين. -->
         <article class="card project project-wide reveal" aria-labelledby="p-badalak">
           <div class="project-head">
-            <h3 id="p-badalak">بدالك <span class="en" lang="en">Badalak</span></h3>
+            <img class="proj-logo" src="assets/img/badalak/logo.svg" width="48" height="48" alt="">
+            <h3 id="p-badalak">بَدَالَك <span class="en" lang="en">Badalak</span></h3>
             <span class="tag">تجريبي</span>
           </div>
           <p class="tagline">«احنا مش مترجم، احنا بنخلّص المصلحة.»</p>
           <p class="sub">تطبيق ويب مجاني للصم وضعاف السمع</p>
-          <p>بدالك تطبيق ويب مجاني للصم وضعاف السمع في مصر، يفتح من متصفح الهاتف دون تحميل. يتكلم بالنيابة عن المستخدم بصوت مصري واضح، ويعرض كلام الطرف الآخر مكتوبًا ومعه صور بسيطة. يعمل في الصيدلية وعند الطبيب وأمام الكاشير وعلى واتساب، وكل قرار فيه مال أو صحة يرجع للمستخدم.</p>
+          <p>بَدَالَك تطبيق ويب مجاني للصم وضعاف السمع في مصر، يفتح من متصفح الهاتف دون تحميل. يتكلم بالنيابة عن المستخدم بصوت مصري واضح، ويعرض كلام الطرف الآخر مكتوبًا ومعه صور بسيطة. يعمل في الصيدلية وعند الطبيب وأمام الكاشير وعلى واتساب، وكل قرار فيه مال أو صحة يرجع للمستخدم.</p>
           <div class="shots-wrap">
-            <div class="shots" role="region" aria-label="صور حقيقية من تطبيق بدالك" tabindex="0">
+            <div class="shots" role="region" aria-label="صور حقيقية من تطبيق بَدَالَك" tabindex="0">
               <figure>
-                <img src="assets/img/badalak/home-390.webp" srcset="assets/img/badalak/home-390.webp 390w, assets/img/badalak/home-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="الشاشة الرئيسية لبدالك: أزرار كبيرة بالصور للصيدلية والكاشير وحجز دكتور والبنك والمواصلات، وزر «وصل في المكان»، وزر طوارئ أحمر.">
-                <figcaption>الشاشة الرئيسية في وضع الصور</figcaption>
+                <img src="assets/img/badalak/home-text-390.webp" srcset="assets/img/badalak/home-text-390.webp 390w, assets/img/badalak/home-text-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="الشاشة الرئيسية لبَدَالَك: ثلاثة أزرار كبيرة، «اتكلم بدالي» و«ترجمة» و«طوارئ» باللون الأحمر.">
+                <figcaption>الرئيسية: وضع الكلام</figcaption>
               </figure>
               <figure>
-                <img src="assets/img/badalak/pharmacy-390.webp" srcset="assets/img/badalak/pharmacy-390.webp 390w, assets/img/badalak/pharmacy-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="محادثة في الصيدلية: الصيدلي يقول إن الدواء موجود، وبدالك يسأل المستخدم لأن فيه بنسلين وعنده حساسية منه، مع اختيارين: «أيوه، أسأله على بديل» و«لأ، خده».">
-                <figcaption>في الصيدلية: بدالك يسألك قبل دواء فيه بنسلين</figcaption>
+                <img src="assets/img/badalak/home-pics-390.webp" srcset="assets/img/badalak/home-pics-390.webp 390w, assets/img/badalak/home-pics-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="الشاشة الرئيسية في وضع الصور: أزرار كبيرة بالأيقونات للصيدلية والكاشير وحجز دكتور والبنك والمواصلات، وزر «بَدَالَك على الكاونتر»، وزر طوارئ.">
+                <figcaption>الرئيسية: وضع الصور</figcaption>
               </figure>
               <figure>
-                <img src="assets/img/badalak/counter-qr-390.webp" srcset="assets/img/badalak/counter-qr-390.webp 390w, assets/img/badalak/counter-qr-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة «وصل في المكان»: اختيارات بالصور لما يريده العميل، ورمز QR يمسحه الموظف بهاتفه.">
-                <figcaption>وصل في المكان: شاشة الكود</figcaption>
+                <img src="assets/img/badalak/talk-390.webp" srcset="assets/img/badalak/talk-390.webp 390w, assets/img/badalak/talk-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة «اتكلم بدالي»: سؤال «عايز إيه؟» مع زر لتصوير الروشتة، واختيارات بالصور للصيدلية والدكتور والمواصلات والمحل والفواتير والورق الحكومي.">
+                <figcaption>اتكلم بدالي: اختار اللي محتاجه</figcaption>
               </figure>
               <figure>
-                <img src="assets/img/badalak/counter-chat-390.webp" srcset="assets/img/badalak/counter-chat-390.webp 390w, assets/img/badalak/counter-chat-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="محادثة «وصل في المكان»: كلام الموظف مكتوب بخط كبير، وتحته ردود سريعة بالصور مثل «أيوه» و«لأ» و«بكام؟» وخانة للكتابة.">
-                <figcaption>وصل في المكان: المحادثة مع الموظف</figcaption>
+                <img src="assets/img/badalak/pharmacy-order-390.webp" srcset="assets/img/badalak/pharmacy-order-390.webp 390w, assets/img/badalak/pharmacy-order-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة طلب من الصيدلية: خانات لاسم الصيدلية ورقم واتساب، وزر لتصوير الروشتة، وعنوان التوصيل، وزر «اكتبلي الرسالة».">
+                <figcaption>طلب دواء من الصيدلية على واتساب</figcaption>
               </figure>
               <figure>
-                <img src="assets/img/badalak/sos-390.webp" srcset="assets/img/badalak/sos-390.webp 390w, assets/img/badalak/sos-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة الطوارئ: أزرار كبيرة بالصور لتعبان ومحتاج إسعاف، وحادثة، وحريق، وحرامي أو خطر، وريحة غاز أو كهربا، وتهت.">
+                <img src="assets/img/badalak/counter-390.webp" srcset="assets/img/badalak/counter-390.webp 390w, assets/img/badalak/counter-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة «بَدَالَك على الكاونتر»: اختيارات بالصور لما يريده العميل، ورمز QR يمسحه الموظف بكاميرا موبايله.">
+                <figcaption>بَدَالَك على الكاونتر: الموظف يمسح الكود</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/badalak/sos-390.webp" srcset="assets/img/badalak/sos-390.webp 390w, assets/img/badalak/sos-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="شاشة الطوارئ: أزرار كبيرة بالصور لتعبان ومحتاج إسعاف، وحادثة، وحريق، وحرامي أو خطر، وريحة غاز أو كهربا، وتهت، وتحتها أرقام الطوارئ في مصر.">
                 <figcaption>شاشة الطوارئ</figcaption>
               </figure>
             </div>
             <p class="shots-hint" aria-hidden="true">اسحب لرؤية باقي الصور</p>
           </div>
           <ul class="feat feat-cols">
-            <li><strong>وجهًا لوجه:</strong> تكتب أو تختار بالصور ما تريده، وبدالك يقوله بصوت للشخص السامع. وكلامه يظهر لك مكتوبًا ومعه كروت (السعر، موجود أم لا، الجرعة).</li>
-            <li><strong>قراءة صورة:</strong> صوّر الروشتة أو أي ورقة ليقرأها بدالك.</li>
+            <li><strong>وجهًا لوجه:</strong> تكتب أو تختار بالصور ما تريده، وبَدَالَك يقوله بصوت للشخص السامع. وكلامه يظهر لك مكتوبًا ومعه كروت (السعر، موجود أم لا، الجرعة).</li>
+            <li><strong>قراءة صورة:</strong> صوّر الروشتة أو أي ورقة ليقرأها بَدَالَك.</li>
             <li><strong>الأمان:</strong> يراجع حساسية الأدوية المحفوظة قبل أي طلب دواء، وأي قرار فيه مال أو صحة يُعرض عليك باختيارات واضحة.</li>
             <li><strong>دواء على واتساب:</strong> يكتب طلب الدواء لترسله من واتساب الخاص بك، ويحوّل رد الصيدلية الصوتي إلى نص وكروت.</li>
-            <li><strong>«وصل في المكان»:</strong> ملصقا QR لكل فرع: واحد للعميل وواحد لهاتف الفرع. تختار طلبك بالصور، فيرنّ هاتف الفرع ويهتز ويفتح المحادثة. وفيه وضع «هاتف واحد» إن لم يكن مع الموظف هاتف.</li>
+            <li><strong>«بَدَالَك على الكاونتر»:</strong> ملصقا QR لكل فرع: واحد للعميل وواحد لهاتف الفرع. تختار طلبك بالصور، فيرنّ هاتف الفرع ويهتز ويفتح المحادثة. وفيه وضع «هاتف واحد» إن لم يكن مع الموظف هاتف.</li>
             <li><strong>طوارئ:</strong> صفارة وكشاف لتنبيه من حولك، وإرسال مكانك للأهل، وجمل جاهزة للإسعاف والشرطة.</li>
             <li><strong>تنبيهات الأصوات:</strong> يهتز الهاتف عند جرس الباب أو بكاء طفل أو إنذار حريق.</li>
             <li><strong>وضع الصور:</strong> أيقونات كبيرة وكلام قليل لمن قراءته محدودة.</li>
-            <li><strong>إشارة:</strong> تعلّم بدالك إشاراتك الخاصة، والتعرّف يتم على هاتفك. ونعمل على مكتبة لغة الإشارة المصرية، وما زالت تُصوَّر وتُراجَع.</li>
-            <li><strong>«مكالمة (تجريبي)»:</strong> بدالك يتصل بدلًا منك، وتقرأ المكالمة مكتوبة وتجيب من هاتفك. تجريبية وغير مفتوحة للناس.</li>
+            <li><strong>إشارة:</strong> تعلّم بَدَالَك إشاراتك الخاصة، والتعرّف يتم على هاتفك. ونعمل على مكتبة لغة الإشارة المصرية، وما زالت تُصوَّر وتُراجَع.</li>
+            <li><strong>«مكالمة (تجريبي)»:</strong> بَدَالَك يتصل بدلًا منك، وتقرأ المكالمة مكتوبة وتجيب من هاتفك. تجريبية وغير مفتوحة للناس.</li>
           </ul>
           <ul class="facts" aria-label="معلومات">
             <li>يفتح من متصفح الهاتف دون تحميل</li>
@@ -168,12 +174,12 @@
             <li>العرض التجريبي يعمل دون إنترنت بعد أول فتح</li>
           </ul>
           <p class="muted">مجاني للصم: <bdi dir="ltr">30</bdi> مهمة في الشهر لكل هاتف، وللشركات باقات. نحتاج <bdi dir="ltr">100</bdi> مجرّب في التجربة.</p>
-          <p class="note"><strong>للشركات:</strong> القانون <bdi dir="ltr">10</bdi> لسنة <bdi dir="ltr">2018</bdi> يُلزم كل شركة بها <bdi dir="ltr">20</bdi> موظفًا أو أكثر بتشغيل <bdi dir="ltr">5%</bdi> على الأقل من ذوي الإعاقة. بدالك يساعد الموظف الأصم على العمل والإنتاج، ويساعد الشركة على خدمة عملائها الصم دون مترجم.</p>
-          <!-- TODO(content): بدالك — تاريخ بداية التجربة، عدد المسجلين بمصدر، الشركاء/أماكن «وصل في المكان» المسموح بذكرها، الجوائز، شعار SVG، صورة شاشة المكالمة (راجع docs/CONTENT-TODO.md) -->
+          <p class="note"><strong>للشركات:</strong> القانون <bdi dir="ltr">10</bdi> لسنة <bdi dir="ltr">2018</bdi> يُلزم كل شركة بها <bdi dir="ltr">20</bdi> موظفًا أو أكثر بتشغيل <bdi dir="ltr">5%</bdi> على الأقل من ذوي الإعاقة. بَدَالَك يساعد الموظف الأصم على العمل والإنتاج، ويساعد الشركة على خدمة عملائها الصم دون مترجم.</p>
+          <!-- TODO(content): بَدَالَك — تاريخ بداية التجربة، عدد المسجلين بمصدر، الشركاء/أماكن «بَدَالَك على الكاونتر» المسموح بذكرها، الجوائز، شعار SVG، صورة شاشة المكالمة (راجع docs/CONTENT-TODO.md) -->
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://wasl.nrg-egypt.com/join.html" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>سجّل كمجرّب</a>
-            <a class="btn btn-ghost" href="https://wasl.nrg-egypt.com" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>افتح بدالك</a>
-            <a class="btn btn-ghost" href="https://wasl.nrg-egypt.com/?demo" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>جرّب العرض التجريبي</a>
+            <a class="btn btn-primary" href="https://badalak.nrg-egypt.com/join.html" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>سجّل كمجرّب</a>
+            <a class="btn btn-ghost" href="https://badalak.nrg-egypt.com" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>افتح بَدَالَك</a>
+            <a class="btn btn-ghost" href="https://badalak.nrg-egypt.com/?demo" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>جرّب العرض التجريبي</a>
           </div>
         </article>
 
@@ -207,8 +213,7 @@
         <article class="card project reveal" aria-labelledby="p-emaratna">
           <div class="project-head">
             <h3 id="p-emaratna">عمارتنا</h3>
-            <!-- TODO(content): حالة عمارتنا (تجريبي/متاح) -->
-            <span class="missing">[ناقص: الحالة]</span>
+            <span class="tag">تجريبي</span>
           </div>
           <p class="sub">إدارة العمارات واتحادات الملاك</p>
           <p class="group-title">للسكان</p>
@@ -228,8 +233,8 @@
             <li>دخول الحارس والتحقق من الزوار.</li>
           </ul>
           <div class="btn-row">
-            <!-- TODO(content): رابط عمارتنا أو زر «اطلب عرض» -->
-            <span class="missing">[ناقص: رابط أو زر «اطلب عرض»]</span>
+            <a class="btn btn-primary" href="#contact"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب عرض</a>
+            <a class="btn btn-ghost" href="emaratna/" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>افتح عمارتنا</a>
           </div>
         </article>
 
@@ -237,8 +242,7 @@
         <article class="card project reveal" aria-labelledby="p-shoghlana">
           <div class="project-head">
             <h3 id="p-shoghlana">شغلانة</h3>
-            <!-- TODO(content): حالة شغلانة -->
-            <span class="missing">[ناقص: الحالة]</span>
+            <span class="tag">تجريبي</span>
           </div>
           <p class="sub">توظيف العمالة بالصوت</p>
           <p class="group-title">للعامل (مجانًا)</p>
@@ -250,8 +254,8 @@
             <li>تطلب عمالة، فيرتّب الذكاء الاصطناعي أنسب المرشحين ويرسل لها القائمة.</li>
           </ul>
           <div class="btn-row">
-            <!-- TODO(content): رابط التسجيل في شغلانة -->
-            <span class="missing">[ناقص: رابط التسجيل]</span>
+            <a class="btn btn-primary" href="#contact"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب عمالة لشركتك</a>
+            <a class="btn btn-ghost" href="shoghlana/" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>سجّل كعامل</a>
           </div>
         </article>
 
@@ -313,7 +317,7 @@
         <form id="contact-form" class="card form" data-endpoint="https://api.nrg-egypt.com/webhook/site-contact" novalidate>
           <div class="field">
             <label for="f-name">الاسم</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80">
           </div>
           <div class="field">
             <label for="f-phone">رقم الموبايل</label>
@@ -326,13 +330,13 @@
               <option value="شراكة">شراكة</option>
               <option value="تطبيق لشركتي">تطبيق لشركتي</option>
               <option value="أتمتة / مساعد ذكي">أتمتة / مساعد ذكي</option>
-              <option value="تجربة وَصْل أو سايفو">تجربة بدالك أو سايفو</option> <!-- القيمة دي بتتبعت للسيرفر بالاسم القديم لحد ما السيرفر يتأكد إنه بيقبل الجديد — docs/CONTENT-TODO.md -->
+              <option value="تجربة بَدَالَك أو سايفو">تجربة بَدَالَك أو سايفو</option>
               <option value="غيره">غير ذلك</option>
             </select>
           </div>
           <div class="field">
             <label for="f-msg">رسالتك <span class="opt">(اختياري)</span></label>
-            <textarea id="f-msg" name="message" maxlength="2000"></textarea>
+            <textarea id="f-msg" name="message" maxlength="1500"></textarea>
           </div>
           <div class="hp" aria-hidden="true">
             <label for="f-website">اترك هذا الحقل فارغًا</label>
@@ -340,7 +344,7 @@
           </div>
           <div class="field consent">
             <label><input id="f-consent" name="consent" type="checkbox" required> أوافق على أن تستخدم NRG اسمي ورقمي للرد على طلبي.</label>
-            <a href="privacy/">سياسة الخصوصية (مسودة)</a>
+            <a href="privacy/">سياسة الخصوصية</a>
           </div>
           <noscript><p class="note">الإرسال من هنا يحتاج JavaScript. راسلنا على واتساب بدلًا من ذلك.</p></noscript>
           <button class="btn btn-primary" type="submit"><svg aria-hidden="true"><use href="#i-send"/></svg>أرسل</button>
@@ -360,13 +364,13 @@
 
 <footer class="site-footer">
   <div class="wrap foot">
-    <p style="margin:0">© NRG · إن آر جي</p>
+    <p style="margin:0">© NRG — <span lang="en">New Rising Generation</span> · إن آر جي</p>
     <ul>
       <li><a href="en/" hreflang="en" lang="en">English</a></li>
       <li><a href="https://wa.me/201508917780" rel="noopener" target="_blank">واتساب</a></li>
       <li><a href="privacy/">سياسة الخصوصية</a></li>
-      <!-- TODO(content): رابط موقع C3 + صفحة فيسبوك NRG بعد إنشائها -->
-      <li><span class="missing">[ناقص: رابط C3]</span></li>
+      <!-- TODO(content): صفحة فيسبوك NRG بعد إنشائها -->
+      <li><a href="https://nrg1c3.github.io/c3-site/" rel="noopener">C3</a></li>
     </ul>
   </div>
 </footer>

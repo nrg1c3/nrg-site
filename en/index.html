@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NRG | Apps, automation and smart assistants in Arabic</title>
   <meta name="description" content="NRG is an apps, technology and AI company: apps for people like Badalak and Sayvo, apps for businesses, and automation with smart assistants.">
-  <meta name="theme-color" content="#0F1F27">
+  <meta name="theme-color" content="#0B1B2B">
   <link rel="alternate" hreflang="ar" href="../">
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="x-default" href="../">
@@ -40,8 +40,7 @@
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="NRG — home">
-      <!-- TODO(content): official NRG logo file — this square is temporary, per the approved design -->
-      <span class="logo" aria-hidden="true">NRG</span>
+      <img class="logo" src="../assets/img/brand/nrg-logo-dark.svg" width="430" height="140" alt="NRG — New Rising Generation">
     </a>
     <nav id="nav" class="nav" aria-label="Sections">
       <a href="#about">About</a>
@@ -97,8 +96,11 @@
           <li>Automation for daily reports and follow-up — we use it ourselves every day.</li>
         </ul>
         <p class="muted" style="margin-block: var(--s-5) 0">Operations and management for our companies are handled by C3, on a separate website.
-          <!-- TODO(content): C3 website link -->
-          <span class="missing">[Missing: C3 website link]</span></p>
+          <!-- C3 link on github.io for now — update when C3 gets its own domain -->
+        </p>
+        <div class="btn-row" style="margin-block-start: var(--s-3)">
+          <a class="btn btn-ghost" href="https://nrg1c3.github.io/c3-site/" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>C3 website</a>
+        </div>
       </div>
     </div>
   </section>
@@ -113,7 +115,8 @@
         <!-- Badalak — source: docs/inputs/wasl/SITE-CARD.md (wins on conflict) + BRIEF. Never "translates sign language". "100 testers" is a goal, not a user count. -->
         <article class="card project project-wide reveal" aria-labelledby="p-badalak">
           <div class="project-head">
-            <h3 id="p-badalak">Badalak <span class="en" lang="ar">بدالك</span></h3>
+            <img class="proj-logo" src="../assets/img/badalak/logo.svg" width="48" height="48" alt="">
+            <h3 id="p-badalak">Badalak <span class="en" lang="ar">بَدَالَك</span></h3>
             <span class="tag">Pilot</span>
           </div>
           <p class="tagline">“Not a translator. Badalak gets the errand done.”</p>
@@ -122,23 +125,27 @@
           <div class="shots-wrap">
             <div class="shots" role="region" aria-label="Real screenshots from the Badalak app (Arabic interface)" tabindex="0">
               <figure>
-                <img src="../assets/img/badalak/home-390.webp" srcset="../assets/img/badalak/home-390.webp 390w, ../assets/img/badalak/home-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Badalak home screen in Arabic: large picture buttons for pharmacy, cashier, doctor’s appointment, bank and transport, a “Wasl in place” button, and a red emergency button.">
-                <figcaption>Home screen in picture mode</figcaption>
+                <img src="../assets/img/badalak/home-text-390.webp" srcset="../assets/img/badalak/home-text-390.webp 390w, ../assets/img/badalak/home-text-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Badalak home screen in Arabic: three large buttons, “Speak for me”, “Translate” and a red “Emergency”.">
+                <figcaption>Home: talk mode</figcaption>
               </figure>
               <figure>
-                <img src="../assets/img/badalak/pharmacy-390.webp" srcset="../assets/img/badalak/pharmacy-390.webp 390w, ../assets/img/badalak/pharmacy-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Pharmacy chat in Arabic: the pharmacist says the medicine is available, and Badalak asks the user because it contains penicillin, which they are allergic to, with two choices: “Yes, ask for a substitute” and “No, take it”.">
-                <figcaption>At the pharmacy: Badalak asks before a medicine with penicillin</figcaption>
+                <img src="../assets/img/badalak/home-pics-390.webp" srcset="../assets/img/badalak/home-pics-390.webp 390w, ../assets/img/badalak/home-pics-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Home screen in picture mode, in Arabic: large icon buttons for pharmacy, cashier, doctor’s appointment, bank and transport, a “Badalak at the counter” button and an emergency button.">
+                <figcaption>Home: picture mode</figcaption>
               </figure>
               <figure>
-                <img src="../assets/img/badalak/counter-qr-390.webp" srcset="../assets/img/badalak/counter-qr-390.webp 390w, ../assets/img/badalak/counter-qr-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="“Wasl in place” screen in Arabic: picture choices for what the customer needs, and a QR code the staff member scans with their phone.">
-                <figcaption>Wasl in place: the code screen</figcaption>
+                <img src="../assets/img/badalak/talk-390.webp" srcset="../assets/img/badalak/talk-390.webp 390w, ../assets/img/badalak/talk-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="“Speak for me” screen in Arabic: “What do you need?” with a button to photograph a prescription, and picture choices for pharmacy, doctor, transport, shop, bills and government papers.">
+                <figcaption>Speak for me: pick what you need</figcaption>
               </figure>
               <figure>
-                <img src="../assets/img/badalak/counter-chat-390.webp" srcset="../assets/img/badalak/counter-chat-390.webp 390w, ../assets/img/badalak/counter-chat-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="“Wasl in place” chat in Arabic: the staff member’s words in large text, with quick picture replies such as “Yes”, “No” and “How much?” and a text box.">
-                <figcaption>Wasl in place: chatting with staff</figcaption>
+                <img src="../assets/img/badalak/pharmacy-order-390.webp" srcset="../assets/img/badalak/pharmacy-order-390.webp 390w, ../assets/img/badalak/pharmacy-order-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Pharmacy order screen in Arabic: fields for the pharmacy name and WhatsApp number, a button to photograph the prescription, the delivery address and a “Write the message for me” button.">
+                <figcaption>Ordering medicine from a pharmacy on WhatsApp</figcaption>
               </figure>
               <figure>
-                <img src="../assets/img/badalak/sos-390.webp" srcset="../assets/img/badalak/sos-390.webp 390w, ../assets/img/badalak/sos-780.webp 780w" sizes="(min-width: 64rem) 12rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Emergency screen in Arabic: large picture buttons for feeling ill and needing an ambulance, accident, fire, thief or danger, gas or electrical smell, and being lost.">
+                <img src="../assets/img/badalak/counter-390.webp" srcset="../assets/img/badalak/counter-390.webp 390w, ../assets/img/badalak/counter-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="“Badalak at the counter” screen in Arabic: picture choices for what the customer needs, and a QR code the staff member scans with their phone camera.">
+                <figcaption>Badalak at the counter: staff scan the code</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/badalak/sos-390.webp" srcset="../assets/img/badalak/sos-390.webp 390w, ../assets/img/badalak/sos-780.webp 780w" sizes="(min-width: 64rem) 10rem, 9.5rem" width="390" height="844" loading="lazy" decoding="async" alt="Emergency screen in Arabic: large picture buttons for feeling ill and needing an ambulance, accident, fire, thief or danger, gas or electrical smell, and being lost, with Egypt’s emergency numbers below.">
                 <figcaption>Emergency screen</figcaption>
               </figure>
             </div>
@@ -149,7 +156,7 @@
             <li><strong>Read a photo:</strong> snap a prescription or any paper for Badalak to read.</li>
             <li><strong>Safety:</strong> checks your saved medicine allergies before any medicine order, and any money or health decision is shown to you as clear choices.</li>
             <li><strong>Medicine on WhatsApp:</strong> writes the medicine order for you to send from your own WhatsApp, and turns the pharmacy’s voice reply into text and cards.</li>
-            <li><strong>“Wasl in place”:</strong> two QR stickers per branch — one for the customer, one for the branch phone. You pick your request in pictures, and the branch phone rings, vibrates and opens the chat. There is a “one phone” mode if the staff member has no phone.</li>
+            <li><strong>“Badalak at the counter”:</strong> two QR stickers per branch — one for the customer, one for the branch phone. You pick your request in pictures, and the branch phone rings, vibrates and opens the chat. There is a “one phone” mode if the staff member has no phone.</li>
             <li><strong>Emergency:</strong> a siren and flashlight to alert people around you, sending your location to family, and ready phrases for ambulance and police.</li>
             <li><strong>Sound alerts:</strong> the phone vibrates for a doorbell, a crying baby or a fire alarm.</li>
             <li><strong>Picture mode:</strong> large icons and few words for people with limited reading.</li>
@@ -165,11 +172,11 @@
           </ul>
           <p class="muted">Free for Deaf users: <bdi>30</bdi> tasks a month per phone; plans for businesses. We need <bdi>100</bdi> testers for the pilot.</p>
           <p class="note"><strong>For businesses:</strong> Egypt’s Law 10 of 2018 requires every company with 20 or more employees to employ at least 5% people with disabilities. Badalak helps Deaf employees work and be productive, and helps companies serve Deaf customers without an interpreter.</p>
-          <!-- TODO(content): Badalak — pilot start date, sign-up count with source, partners/"Wasl in place" locations allowed to be named, awards, SVG logo, call screen screenshot (see docs/CONTENT-TODO.md) -->
+          <!-- TODO(content): Badalak — pilot start date, sign-up count with source, partners/"Badalak at the counter" locations allowed to be named, awards, SVG logo, call screen screenshot (see docs/CONTENT-TODO.md) -->
           <div class="btn-row">
-            <a class="btn btn-primary" href="https://wasl.nrg-egypt.com/join.html" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>Join as a tester</a>
-            <a class="btn btn-ghost" href="https://wasl.nrg-egypt.com" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>Open Badalak</a>
-            <a class="btn btn-ghost" href="https://wasl.nrg-egypt.com/?demo" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Try the demo</a>
+            <a class="btn btn-primary" href="https://badalak.nrg-egypt.com/join.html" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>Join as a tester</a>
+            <a class="btn btn-ghost" href="https://badalak.nrg-egypt.com" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>Open Badalak</a>
+            <a class="btn btn-ghost" href="https://badalak.nrg-egypt.com/?demo" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Try the demo</a>
           </div>
         </article>
 
@@ -202,8 +209,7 @@
         <article class="card project reveal" aria-labelledby="p-emaratna">
           <div class="project-head">
             <h3 id="p-emaratna">Emaratna <span class="en" lang="ar">عمارتنا</span></h3>
-            <!-- TODO(content): Emaratna status; confirm English name -->
-            <span class="missing">[Missing: status]</span>
+            <span class="tag">Pilot</span>
           </div>
           <p class="sub">Building and owners’ association management</p>
           <p class="group-title">For residents</p>
@@ -223,16 +229,15 @@
             <li>Guard login and visitor verification.</li>
           </ul>
           <div class="btn-row">
-            <!-- TODO(content): Emaratna link or "Request a demo" button -->
-            <span class="missing">[Missing: link or “Request a demo” button]</span>
+            <a class="btn btn-primary" href="#contact"><svg aria-hidden="true"><use href="#i-chat"/></svg>Request a demo</a>
+            <a class="btn btn-ghost" href="../emaratna/" rel="noopener"><svg aria-hidden="true"><use href="#i-open"/></svg>Open Emaratna</a>
           </div>
         </article>
 
         <article class="card project reveal" aria-labelledby="p-shoghlana">
           <div class="project-head">
             <h3 id="p-shoghlana">Shoghlana <span class="en" lang="ar">شغلانة</span></h3>
-            <!-- TODO(content): Shoghlana status; confirm English name -->
-            <span class="missing">[Missing: status]</span>
+            <span class="tag">Pilot</span>
           </div>
           <p class="sub">Hiring workers by voice</p>
           <p class="group-title">For workers (free)</p>
@@ -244,8 +249,8 @@
             <li>Request workers, and AI ranks the best-fit candidates and sends you the list.</li>
           </ul>
           <div class="btn-row">
-            <!-- TODO(content): Shoghlana sign-up link -->
-            <span class="missing">[Missing: sign-up link]</span>
+            <a class="btn btn-primary" href="#contact"><svg aria-hidden="true"><use href="#i-chat"/></svg>Request workers for your company</a>
+            <a class="btn btn-ghost" href="../shoghlana/" rel="noopener"><svg aria-hidden="true"><use href="#i-join"/></svg>Sign up as a worker</a>
           </div>
         </article>
 
@@ -305,7 +310,7 @@
         <form id="contact-form" class="card form" data-endpoint="https://api.nrg-egypt.com/webhook/site-contact" novalidate>
           <div class="field">
             <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100">
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80">
           </div>
           <div class="field">
             <label for="f-phone">Mobile number</label>
@@ -319,13 +324,13 @@
               <option value="شراكة">Partnership</option>
               <option value="تطبيق لشركتي">An app for my company</option>
               <option value="أتمتة / مساعد ذكي">Automation / smart assistant</option>
-              <option value="تجربة وَصْل أو سايفو">Trying Badalak or Sayvo</option> <!-- القيمة دي بتتبعت للسيرفر بالاسم القديم لحد ما السيرفر يتأكد إنه بيقبل الجديد — docs/CONTENT-TODO.md -->
+              <option value="تجربة بَدَالَك أو سايفو">Trying Badalak or Sayvo</option>
               <option value="غيره">Something else</option>
             </select>
           </div>
           <div class="field">
             <label for="f-msg">Your message <span class="opt">(optional)</span></label>
-            <textarea id="f-msg" name="message" maxlength="2000"></textarea>
+            <textarea id="f-msg" name="message" maxlength="1500"></textarea>
           </div>
           <div class="hp" aria-hidden="true">
             <label for="f-website">Leave this field empty</label>
@@ -333,7 +338,7 @@
           </div>
           <div class="field consent">
             <label><input id="f-consent" name="consent" type="checkbox" required> I agree that NRG may use my name and number to reply to my request.</label>
-            <a href="privacy/">Privacy policy (draft)</a>
+            <a href="privacy/">Privacy policy</a>
           </div>
           <noscript><p class="note">Sending from here needs JavaScript. Please message us on WhatsApp instead.</p></noscript>
           <button class="btn btn-primary" type="submit"><svg aria-hidden="true"><use href="#i-send"/></svg>Send</button>
@@ -353,13 +358,13 @@
 
 <footer class="site-footer">
   <div class="wrap foot">
-    <p style="margin:0">© NRG</p>
+    <p style="margin:0">© NRG — New Rising Generation</p>
     <ul>
       <li><a href="../" hreflang="ar" lang="ar">العربية</a></li>
       <li><a href="https://wa.me/201508917780" rel="noopener" target="_blank">WhatsApp</a></li>
       <li><a href="privacy/">Privacy policy</a></li>
-      <!-- TODO(content): C3 website link + NRG Facebook page once created -->
-      <li><span class="missing">[Missing: C3 link]</span></li>
+      <!-- TODO(content): NRG Facebook page once created -->
+      <li><a href="https://nrg1c3.github.io/c3-site/" rel="noopener">C3</a></li>
     </ul>
   </div>
 </footer>
