@@ -35,7 +35,7 @@
 - بدون أي سكربتات أو تتبع (analytics/pixels) من طرف تالت إلا بموافقة.
 - الخطوط مستضافة محليًا داخل `assets/fonts/` (woff2).
 - `.nojekyll` في الجذر. ملف `CNAME` بـ `nrg-egypt.com` **ما يتضافش** غير لما المستخدم يقول إن الدومين جاهز.
-- **النشر (الوضع الحالي، 3 ديسمبر 2026):** إعداد GitHub Pages لسه على «Deploy from a branch» من الفرع `fix/touch-targets-og` (التغيير من Settings مقفول على أدوات Claude). يعني بعد أي تعديل: ادمج `main` في `fix/touch-targets-og` وارفعه، وده بينشر على `https://nrg1c3.github.io/nrg-site/`. في الوضع ده `docs/` و`CLAUDE.md` بيتنشروا كمان. لما المستخدم يحوّل Source لـ «GitHub Actions»، الكلام اللي جاي هو اللي يمشي:
+- **النشر (3 ديسمبر 2026):** GitHub Pages بقى Source = «GitHub Actions» و Custom domain = `nrg-egypt.com`. الـ workflow بينشر من الفرع الافتراضي بس (قيود بيئة github-pages)، والفرع الافتراضي لسه `claude/focused-gates-pzm50k` — فبعد أي تعديل: ارفعه على الفرع ده وعلى `main`، والنشر بيحصل أوتوماتيك أو بـ `gh api -X POST repos/nrg1c3/nrg-site/actions/workflows/pages.yml/dispatches -f ref=claude/focused-gates-pzm50k`. لما الفرع الافتراضي يبقى `main`، النشر يبقى من `main` بس. الفرع `fix/touch-targets-og` ما بقاش له لازمة.
 - **النشر:** `main` = الموقع المنشور (GitHub Actions: `.github/workflows/pages.yml`). الشغل الجديد على فرع تاني ويدخل `main` بـ pull request. الـ workflow بيستبعد `docs/` و`CLAUDE.md` و`README.md` — أي ملف داخلي جديد في الجذر لازم يتضاف للاستبعاد.
 - كل الروابط نسبية عشان الموقع يشتغل على `*.github.io` وعلى الدومين بعدين.
 
