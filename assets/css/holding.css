@@ -1,0 +1,107 @@
+/* holding.css — أنماط صفحة المجموعة. كل القيم من tokens.css، منطقية عشان تشتغل RTL وLTR. */
+
+.hero--group h1 { max-inline-size: 24ch; }
+html[dir="rtl"] .hero--group h1 { max-inline-size: 20ch; }
+html[dir="ltr"] .hero--group h1 { max-inline-size: 24ch; }
+html[dir="rtl"] .hero--div h1 { max-inline-size: 16ch; }
+.hero--group .lead { margin-block-end: var(--s-2); }
+.hero--group .lead + .lead { margin-block-end: var(--s-5); }
+.hero--div h1 { max-inline-size: 20ch; }
+.crumb { color: var(--c-text-2); font: 600 var(--fs-sm)/1.4 var(--f-head); margin-block-end: var(--s-3); }
+.crumb a { color: var(--c-text-2); text-decoration: none; }
+.crumb a:hover { color: var(--c-amber); }
+.crumb span { color: var(--c-slate); }
+
+/* الأقسام */
+.div-grid { display: grid; gap: var(--s-3); margin-block-start: var(--s-5); }
+.div-card {
+  display: grid; gap: var(--s-1); block-size: 100%;
+  background: var(--c-surface); border: var(--line) solid var(--c-border); border-radius: var(--radius-lg);
+  padding: var(--s-5); color: var(--c-text); text-decoration: none;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.div-card:hover { border-color: var(--c-accent); transform: translateY(-2px); }
+.div-card .n { font: 800 var(--fs-sm)/1 var(--f-head); color: var(--c-accent); letter-spacing: 0.12em; }
+.div-card h3 { font-size: var(--fs-xl); margin: 0; }
+.div-card p { margin: 0; color: var(--c-text-2); }
+.div-card .more { margin-block-start: var(--s-2); font: 700 var(--fs-sm)/1.4 var(--f-head); color: var(--c-amber); }
+.div-card.small { padding: var(--s-4); }
+.div-card.small h3 { font-size: var(--fs-lg); }
+
+/* المنتجات */
+.port-grid { display: grid; gap: var(--s-3); margin-block-start: var(--s-5); }
+.port-card {
+  display: grid; align-content: start; gap: var(--s-2);
+  background: var(--c-surface); border: var(--line) solid var(--c-border); border-radius: var(--radius-lg);
+  padding: var(--s-5);
+}
+.port-head { display: flex; align-items: center; gap: var(--s-3); }
+.port-head h3 { min-inline-size: 0; }
+.port-logo {
+  inline-size: 44px; block-size: 44px; flex: 0 0 auto;
+  border-radius: 12px; object-fit: cover; background: #1B3A57;
+}
+.port-logo--mark {
+  display: grid; place-items: center; border: var(--line) solid var(--c-border);
+  color: var(--c-amber); font: 800 1.05rem/1 var(--f-head);
+}
+.port-card h3 { font-size: var(--fs-lg); margin: 0; }
+.port-card h3 .en { color: var(--c-text-2); font-size: var(--fs-sm); font-weight: 700; }
+.port-card p { margin: 0; color: var(--c-text-2); }
+.port-card .tag { justify-self: start; }
+.port-card a {
+  display: inline-flex; align-items: center; gap: var(--s-1); min-block-size: var(--tap);
+  color: var(--c-amber); font: 700 var(--fs-sm)/1 var(--f-head); text-decoration: none;
+}
+.port-card a:hover { color: var(--c-accent); }
+.port-card a svg { inline-size: 1em; block-size: 1em; }
+
+.port-card .links { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-4); }
+.port-card .links a { margin-block-start: 0; }
+.why { margin-block-start: var(--s-5); }
+
+/* شغل القسم */
+.work-grid { display: grid; gap: var(--s-3); margin-block-start: var(--s-5); }
+.work-card { display: flex; flex-direction: column; }
+.work-card h3 { font-size: var(--fs-lg); margin-block-end: var(--s-1); }
+.work-card p { margin: 0; color: var(--c-text-2); }
+.work-link {
+  display: inline-flex; align-items: center; gap: var(--s-1); min-block-size: var(--tap);
+  margin-block-start: auto; padding-block-start: var(--s-2); color: var(--c-amber); font: 700 var(--fs-sm)/1 var(--f-head); text-decoration: none;
+}
+.work-link svg { inline-size: 1em; block-size: 1em; }
+
+/* الخطوات */
+.three.plain li { grid-template-columns: 1fr; }
+
+.steps { display: grid; gap: var(--s-2); margin-block-start: var(--s-5); counter-reset: s; }
+.steps li {
+  display: grid; grid-template-columns: auto 1fr; align-items: start; gap: var(--s-3);
+  padding: var(--s-4) var(--s-5); border: var(--line) solid var(--c-border); border-radius: var(--radius);
+  background: color-mix(in srgb, var(--c-surface) 60%, transparent);
+}
+.steps .n {
+  display: inline-grid; place-items: center; inline-size: 1.75rem; block-size: 1.75rem;
+  border-radius: 50%; background: var(--c-accent); color: var(--c-on-accent); font: 800 var(--fs-sm)/1 var(--f-head);
+}
+
+/* ملاحظات المسودة */
+.draft-note {
+  margin-block-start: var(--s-5); padding: var(--s-3) var(--s-4);
+  border: 1px dashed var(--c-amber); border-radius: var(--radius-sm);
+  color: var(--c-amber); font-size: var(--fs-sm); max-inline-size: 46rem;
+}
+.foot-draft { margin: 0; color: var(--c-amber); font-weight: 700; }
+.others-h { margin-block-start: var(--s-7); }
+
+@media (min-width: 40rem) {
+  .div-grid, .port-grid, .work-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 64rem) {
+  .div-grid { grid-template-columns: repeat(3, 1fr); }
+  .div-grid.small { grid-template-columns: repeat(4, 1fr); }
+  .port-grid { grid-template-columns: repeat(3, 1fr); }
+  .work-grid { grid-template-columns: repeat(3, 1fr); }
+  .mbar { display: none; }
+  body:has(.mbar) { padding-block-end: 0; }
+}
