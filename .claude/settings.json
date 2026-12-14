@@ -31,7 +31,8 @@
     "playwright@claude-plugins-official": true,
     "last30days@last30days-skill": true,
     "humanizer@humanizer": true,
-    "context-mode@context-mode": true
+    "context-mode@context-mode": true,
+    "context7@claude-plugins-official": true
   },
   "hooks": {
     "SessionStart": [
