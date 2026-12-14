@@ -1,10 +1,12 @@
-# ينشر الموقع على GitHub Pages مع كل push على main.
+# ينشر الموقع على GitHub Pages مع كل push على فرع claude/focused-gates-pzm50k (الفرع الوحيد المسموح له ينشر).
 # بينشر ملفات الموقع بس: docs/ وCLAUDE.md وREADME.md وDESIGN.md و.claude/ ما بيتنشروش (فيهم ملاحظات داخلية).
 name: Deploy site to GitHub Pages
 
 on:
   push:
-    branches: [main, claude/focused-gates-pzm50k]
+    # Only this branch may deploy (the github-pages environment allows it alone).
+    # A push to main used to start a run that always failed. To publish, bring main into this branch.
+    branches: [claude/focused-gates-pzm50k]
   workflow_dispatch:
 
 permissions:
