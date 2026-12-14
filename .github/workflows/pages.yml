@@ -1,5 +1,5 @@
 # ينشر الموقع على GitHub Pages مع كل push على main.
-# بينشر ملفات الموقع بس: docs/ وCLAUDE.md وREADME.md ما بيتنشروش (فيهم ملاحظات داخلية).
+# بينشر ملفات الموقع بس: docs/ وCLAUDE.md وREADME.md وDESIGN.md و.claude/ ما بيتنشروش (فيهم ملاحظات داخلية).
 name: Deploy site to GitHub Pages
 
 on:
@@ -29,9 +29,10 @@ jobs:
           mkdir _site
           tar --exclude='./.git' --exclude='./.github' --exclude='./docs' \
             --exclude='./CLAUDE.md' --exclude='./README.md' --exclude='./_site' \
+            --exclude='./DESIGN.md' --exclude='./.claude' \
             -cf - . | tar -xf - -C _site
           test -f _site/index.html && test -f _site/en/index.html
-          test ! -e _site/docs && test ! -e _site/CLAUDE.md
+          test ! -e _site/docs && test ! -e _site/CLAUDE.md && test ! -e _site/DESIGN.md && test ! -e _site/.claude
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
