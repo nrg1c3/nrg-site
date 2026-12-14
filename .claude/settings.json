@@ -23,6 +23,12 @@
         "source": "github",
         "repo": "mksglu/context-mode"
       }
+    },
+    "jam": {
+      "source": {
+        "source": "github",
+        "repo": "wespreadjam/openaeo"
+      }
     }
   },
   "enabledPlugins": {
@@ -32,7 +38,8 @@
     "last30days@last30days-skill": true,
     "humanizer@humanizer": true,
     "context-mode@context-mode": true,
-    "context7@claude-plugins-official": true
+    "context7@claude-plugins-official": true,
+    "openaeo@jam": true
   },
   "hooks": {
     "SessionStart": [
