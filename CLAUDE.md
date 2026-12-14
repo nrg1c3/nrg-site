@@ -64,5 +64,5 @@
 
 ## التصميم والأدوات
 - قبل أي شغل في الشكل اقرا `DESIGN.md` (ملخص `assets/css/tokens.css` وقواعد العربي من اليمين للشمال). أي تغيير في التصميم لسه محتاج موافقة محمد على المقترح.
-- إضافات Claude Code متفعّلة في `.claude/settings.json`: Superpowers، frontend-design، Playwright (تجربة الصفحات على مقاسات الموبايل)، last30days.
+- إضافات Claude Code متفعّلة في `.claude/settings.json`: Superpowers، frontend-design، Playwright (تجربة الصفحات على مقاسات الموبايل)، last30days، وhumanizer (يشيل علامات كتابة الـAI من النصوص الإنجليزي).
 - طريقة شغل Superpowers ما بتلغيش قواعد الـbranch والـPR والمراجعة اللي فوق.
