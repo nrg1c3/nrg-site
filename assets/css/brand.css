@@ -1,17 +1,27 @@
 /* brand.css — مقاسات لوجو NRG Holding Group. بيتحمّل بعد holding.css عشان يكسب.
    المصدر: nrg-brand-install.md من كيت المصمم (10 ديسمبر 2026). الأرقام منه حرفيًا. */
 
-/* ديسكتوب وتابلت: صف واحد، اللوجو 28px */
-.brand .logo-wide { display: inline-block; block-size: 1.75rem; inline-size: auto; }
+/* الهيدر: لوجو NRG الرسمي (المونوجرام + كلمة NRG) وتحته/جنبه HOLDING GROUP */
+.brand .logo-mark { display: inline-block; block-size: 2.75rem; inline-size: auto; flex: none; }
+.brand .logo-word {
+  display: inline-flex; align-items: center; align-self: center;
+  block-size: 2.125rem;
+  padding-inline: 0.6875rem;
+  border-inline-start: 2px solid var(--c-accent);
+  color: var(--c-text);
+  font: 600 0.6875rem/1 var(--f-body);
+  letter-spacing: 0.34em;
+  white-space: nowrap;
+}
 
-/* موبايل (<640px): اللوجو ياخد صف لوحده عشان سطر HOLDING GROUP يفضل مقروء.
-   العرض هو اللي بيتحكم، فمفيش تشويه: 18.4375rem = 295px = 11.35 × 26px. */
+/* موبايل (<640px): اللوجو أصغر شوية والصف يفضل واحد. */
 @media (max-width: 39.99rem) {
   .bar { flex-wrap: wrap; row-gap: var(--s-2); padding-block: var(--s-2); min-height: 0; }
-  .brand { flex: 1 0 100%; min-block-size: 0; }
-  .brand .logo-wide { display: block; inline-size: min(100%, 18.4375rem); block-size: auto; }
+  .brand { min-block-size: 0; gap: var(--s-1); }
+  .brand .logo-mark { block-size: 2.125rem; }
+  .brand .logo-word { block-size: 1.625rem; font-size: 0.5625rem; padding-inline: 0.4375rem; letter-spacing: 0.28em; }
   .bar-actions { margin-inline-start: auto; }
-  /* الهيدر بقى 99px، فلازم نزود مسافة التثبيت عشان عنوان القسم ما يختفيش وراه */
+  /* مسافة تثبيت عشان عنوان القسم ما يختفيش ورا الهيدر الثابت */
   html { scroll-padding-block-start: 7rem; }
 }
 
